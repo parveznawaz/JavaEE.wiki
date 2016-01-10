@@ -40,17 +40,18 @@ getSession() and getSession(true) is same. It creates a new session if session d
 **getMaxInactiveInterval** - Returns the maximum time in seconds that is allowed between clients requests  
 **invalidate** - Ends the session  
 
-## Setting session timeout
-3 ways a session can die
-**It time out
-** You call invalidate() on the session object
-** The application goes down.
+## Setting session timeout  
+3 ways a session can die  
+* It time out
+* You call invalidate() on the session object
+* The application goes down.
 
 ## Configuring session time out
-** session timeout in DD in minutes
-    <session-config>
-      <session-timeout>15</session-timeout>
-    </session-config>
-** setting timeout for a specific session in seconds (eg: 20minutes)
-    session.setMaxInactiveInterval(20*60);
-If you pass 0 as parameter, session will be invalidate immediately.
+**setting session timeout in DD in minutes**  
+`<session-config>  
+<session-timeout>15</session-timeout>    
+</session-config>`  
+  
+**setting timeout for a specific session in seconds (eg: 20minutes)**  
+`session.setMaxInactiveInterval(20*60);`  
+If you pass 0 as parameter, session will be invalidate immediately.  
