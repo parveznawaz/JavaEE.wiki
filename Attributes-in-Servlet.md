@@ -1,7 +1,7 @@
 An attribute is an object set into one of three other servlet API objects  
 1. ServletContext: All the servlet/JSP can set/get data. It is not thread safe.    
-2. HttpServletRequest (or ServletRequest): For each session, servlets/JSP have access. For example: Shopping cart  
-3. HttpSession: Servlet can set data and JSP view can get data.  
+2. HttpServletRequest (or ServletRequest):Servlet can set data and JSP view can get data   
+3. HttpSession: For each session, servlets/JSP have access. Session can persists across multiple requests from the same client. Session attribute is thread safe. For example: Shopping cart.  
 
 
 As ServletContext is not thread safe, it is recommended to make call to get/set method under synchronized block.  
